@@ -1,0 +1,25 @@
+/* Aurora Button page shell: the whole game is drawn on one canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #071426; }
+body {
+  min-height: 100vh;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  overflow: hidden;
+}
+#stage { position: relative; width: 100vw; height: 100vh; }
+#rink {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  touch-action: none;
+}
+#fallback {
+  position: absolute;
+  inset: auto 0 12px 0;
+  margin: 0;
+  text-align: center;
+  color: #bcd8f5;
+  font-size: 14px;
+  pointer-events: none;
+}
